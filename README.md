@@ -57,6 +57,7 @@ Native c++ MoQ client goes brrrrr ^_^
 - [std::hive](https://isocpp.org/files/papers/P0447R19.html)
 - [MoQT](https://datatracker.ietf.org/doc/draft-ietf-moq-transport/)
 - [MoQ-Lite](https://www.ietf.org/archive/id/draft-lcurley-moq-lite-01.html)
+- [Bf-Tree](https://www.vldb.org/pvldb/vol17/p3442-hao.pdf)
 
 ### NVI<3M
 
