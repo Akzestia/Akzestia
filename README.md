@@ -76,3 +76,5 @@ Fable 5.2, useless
 Prime betrayed Nvim ...............
 
 (Lean Psychosis^Lean Psychosis) * Gemini
+
+Vibes > TLA+ > Lean
