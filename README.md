@@ -24,6 +24,8 @@ Native c++ MoQ client goes brrrrr ^_^
 
 ### Best Tools & Languages
 
+c++ is lwk superior だよね？^_^
+
 [![](https://skillicons.dev/icons?i=arch,neovim,bash,rust,ts,cpp)](https://skillicons.dev)
 <br/>
 [![](https://skillicons.dev/icons?i=deno,html,scss,wasm)](https://skillicons.dev)
