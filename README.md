@@ -11,7 +11,7 @@ UI/UX Designer · 2D Artist
 
 Salary expectations: xhigh ^^
 
-Principal Engineer & Head of R&D @ [wanime.io](https://github.com/TimeTo10X)
+Distinguished Engineer & Head of R&D @ [wanime.io](https://github.com/TimeTo10X)
 
 ~~Rewrite c++ to rust~~ Rewrite rust to c++ ^_^
 
