@@ -86,3 +86,5 @@ Internet is so fcxing dead bruuuh.......
 rip Anna's Archive >_<
 
 Gyat do I love Dystopia wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww
+
+2027 - Time to get my type 11/10 Asian Waifu だよ ^_^
